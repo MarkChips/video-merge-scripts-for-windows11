@@ -35,3 +35,11 @@ To add the script to the context menu for folders:
 
 - Ensure that all video files are in MP4 format for the script to work correctly.
 - The resulting video file will be created in the same directory as the original videos.
+
+## License
+
+MIT License
+
+## Credits
+
+Scripts and README by Mark Chipperfield.
